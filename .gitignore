@@ -1,0 +1,13 @@
+# Terraform state and local working files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+
+# Real variable values (contain your email)
+terraform.tfvars
+*.auto.tfvars
+
+# Keep the example file
+!terraform.tfvars.example

@@ -1,0 +1,2 @@
+Azure budget alert received:
+@{string(triggerBody())}

@@ -1,0 +1,4 @@
+resourcecontainers
+| where type =~ "microsoft.resources/subscriptions/resourcegroups"
+| project resourceGroup, location
+| order by resourceGroup asc

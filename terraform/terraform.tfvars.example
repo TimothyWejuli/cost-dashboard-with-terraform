@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and fill in your own values.
+# terraform.tfvars is ignored by git so your email stays out of the repo.
+yourname    = "yourname"
+location    = "East US"
+alert_email = "you@example.com"
