@@ -1,4 +1,4 @@
-# Build Azure Cost Alerts with Terraform
+# Cost Dashboard with Terraform
 
 Cost visibility and automated budget alerts for an Azure subscription. Terraform deploys a monthly budget, an alert action group, a Logic App, and a Log Analytics workspace. The Logic App sends a custom alert email, and an Azure Workbook shows month-to-date spend by resource group.
 
